@@ -65,7 +65,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configurer Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       - name: Construire l image Docker
         uses: docker/build-push-action@v7
