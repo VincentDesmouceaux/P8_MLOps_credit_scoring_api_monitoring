@@ -3,7 +3,7 @@ name = "p8-mlops-credit-scoring-api-monitoring"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-    "evidently>=0.7.21",
+    "evidently>=0.7.23",
     "fastapi>=0.141.1",
     "mlflow==3.18.0",
     "numpy==2.5.0",
