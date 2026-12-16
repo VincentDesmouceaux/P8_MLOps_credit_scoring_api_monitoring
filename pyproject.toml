@@ -14,7 +14,7 @@ dependencies = [
     "psutil>=7.2.2",
     "psycopg[binary]>=3.3.4",
     "python-dotenv>=1.2.3",
-    "sqlalchemy>=2.0.52",
+    "sqlalchemy>=2.1.10",
     "streamlit>=1.62.0",
     "uvicorn>=0.52.4",
     "xgboost==3.3.0",
